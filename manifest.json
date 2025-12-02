@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Spectrum News Companion",
+  "version": "1.0.0",
+  "permissions": ["sidePanel", "activeTab"],
+  "side_panel": { "default_path": "index.html" },
+  "action": { "default_title": "Open Spectrum" },
+  "background": { "service_worker": "src/background.ts" }
+}
